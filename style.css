@@ -321,7 +321,8 @@ body {
   text-align: left;
   white-space: pre-line;
 }
-.method-note {
-  text-align: left !important;
+/* 点数の説明文を左寄せし、JS内の改行も表示する */
+.result-message {
+  text-align: left;
   white-space: pre-line;
 }
