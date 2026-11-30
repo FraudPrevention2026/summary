@@ -151,11 +151,10 @@ function showResult() {
     <div class="score-number">${totalScore}<span> / 36 点</span></div>
     <p class="score-caption">詐欺耐性診断テスト得点</p>
     <p class="result-message">点数が高いほど、今回の回答の中に
-  見直しておきたいポイントが
-  多くあります。この点数は詐欺に遭う確率や、
-  あなた個人の危険度を示すものではありません。
-  点数にかかわらず、不審な連絡は必ず
-  別の方法で確認しましょう。
+  見直しておきたいポイントが多くあります。
+  この点数は詐欺に遭う確率や、あなた個人の危険度を
+  示すものではありません。点数にかかわらず、
+  不審な連絡は必ず別の方法で確認しましょう。
 </p>
     <h2 class="section-title">見直しておきたいポイント</h2>
     ${attentionHtml}
