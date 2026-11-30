@@ -326,3 +326,12 @@ body {
   text-align: left;
   white-space: pre-line;
 }
+/* 結果画面の「覚えておこう」の文章 */
+.important-note p {
+  white-space: pre-line;
+}
+
+/* 結果画面の配点に関する注釈 */
+.method-note {
+  white-space: pre-line;
+}

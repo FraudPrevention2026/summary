@@ -149,13 +149,19 @@ function showResult() {
     <div class="result-kicker">YOUR CHECK RESULT</div>
     <h1 class="result-title">詐欺耐性診断テスト結果</h1>
     <div class="score-number">${totalScore}<span> / 36 点</span></div>
-    <p class="score-caption">詐欺耐性診断テスト得点（試作）</p>
-    <p class="result-message">この点数は、9項目への回答傾向を<br>振り返るための目安です。被害に遭う確率や、<br>あなた個人の危険度を示すものではありません。</p>
+    <p class="score-caption">詐欺耐性診断テスト得点</p>
+    <p class="result-message">点数が高いほど、今回の回答の中に
+  見直しておきたいポイントが
+  多くあります。この点数は詐欺に遭う確率や、
+  あなた個人の危険度を示すものではありません。
+  点数にかかわらず、不審な連絡は必ず
+  別の方法で確認しましょう。
+</p>
     <h2 class="section-title">見直しておきたいポイント</h2>
     ${attentionHtml}
     <div class="important-note">
       <strong>覚えておこう</strong>
-      <p>急かされても、その場で決めない。\n連絡をいったん止め、公式窓口など自分で確認した連絡先から\n確かめ、必要なら誰かに相談しよう。</p>
+      <p>急かされても、その場で決めない。\n連絡をいったん止め、公式窓口など自分で確認した\n連絡先から確かめ、必要なら誰かに相談しよう。</p>
     </div>
     <p class="method-note">配点はゲーム用の暫定方式です。\n消費者庁が公式に定めた採点基準ではなく、\n合計点と被害発生確率の関係も検証されていません。</p>
     <div class="result-buttons">
